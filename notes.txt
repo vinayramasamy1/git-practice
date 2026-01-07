@@ -1,2 +1,1 @@
-This is my second commit.
-Let's hope it works.
+It worked, let's go!
